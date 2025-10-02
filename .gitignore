@@ -1,0 +1,5 @@
+.idea
+.testing
+vendor
+*.xlsx
+.DS_store
